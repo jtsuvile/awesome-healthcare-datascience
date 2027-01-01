@@ -30,7 +30,8 @@ Have a good resource that is not here? Make a pull request!
 - [NHS Python community](https://github.com/nhs-pycom) 
 - [NHSX](https://github.com/nhsx) 
 - [Clinical Scientific Computing at Guy's and St Thomas' NHS Foundation Trust](https://github.com/GSTT-CSC) 
-
+- [Healthcare Decision Intelligence (hdi)](https://github.com/SabyasachiMS/healthcare-decision-intelligence) is an open-source Python framework (MIT) for healthcare and oncology launch analytics, adaptive Bayesian MMM, causal targeting, and reproducible benchmarks on public U.S. CMS Medicare Part D, FDA CDER, and Open Payments data
+  
 # Open source datasets
 - [PhysioNet](https://physionet.org/about/database/) contains a large number of datasets with physiological origin. One of the more famous datasets there is [MIMIC-IV](https://physionet.org/content/mimiciv/2.2/) dataset on intensive care visits
 - [AIDA data hub](https://datahub.aida.scilifelab.se/) is a Swedish repository for medical imaging data
